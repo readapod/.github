@@ -11,7 +11,9 @@
 
 <p align="center">
   <a href="https://readapod.com">Website</a> ·
-  <a href="https://readapod.com/mcp">MCP &amp; CLI</a> ·
+  <a href="https://readapod.com/docs">Docs</a> ·
+  <a href="https://readapod.com/docs/mcp">MCP</a> ·
+  <a href="https://readapod.com/docs/cli">CLI</a> ·
   <a href="https://readapod.com/pricing">Pricing</a> ·
   <a href="https://readapod.com/for-ai">For AI</a> ·
   <a href="mailto:support@readapod.com">support@readapod.com</a>
